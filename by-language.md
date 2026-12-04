@@ -1487,7 +1487,7 @@
 
 ## Visual Basic .NET 
 
-- [Bitpainter75/FerrumPix](https://github.com/Bitpainter75/FerrumPix) - FerrumPix is a desktop photo management and editing application for Linux,  Windows and macOS.
+- [Bitpainter75/FerrumPix](https://github.com/Bitpainter75/FerrumPix) - FerrumPix is a desktop photo management and editing application for Linux, Windows and macOS.
 
 ## Vue 
 
