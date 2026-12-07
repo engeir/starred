@@ -1675,7 +1675,7 @@
 
 ## linux 
 
-- [vicrodh/chilpa](https://github.com/vicrodh/chilpa) - Crossplatform Music Player HiFi, BitPerfect, Multi Source
+- [vicrodh/chilpa](https://github.com/vicrodh/chilpa) - Chilpa is a native Hi-Fi music player unifying local libraries and self-hosted services through a dedicated bit-perfect audio engine. Its open plugin architecture keeps sources independent—one cohesiv
 - [noctalia-dev/noctalia](https://github.com/noctalia-dev/noctalia) - A sleek, customizable desktop shell crafted for Wayland.
 - [moiCR/Capsule](https://github.com/moiCR/Capsule) - A Wayland desktop shell built with GPUI
 - [thornbux/glimt](https://github.com/thornbux/glimt) - Quick image viewer in Rust inspired by Geeqie
@@ -1816,7 +1816,7 @@
 - [bennypowers/nvim-regexplainer](https://github.com/bennypowers/nvim-regexplainer) - Describe the regexp under the cursor
 - [is0n/fm-nvim](https://github.com/is0n/fm-nvim) - 🗂 Neovim plugin that lets you use your favorite terminal file managers (and fuzzy finders) from within Neovim.
 - [AstroNvim/AstroNvim](https://github.com/AstroNvim/AstroNvim) - AstroNvim is an aesthetic and feature-rich neovim config that is extensible and easy to use with a great set of plugins
-- [budswa/nvim](https://github.com/budswa/nvim) - 
+- [confit-co/nvim](https://github.com/confit-co/nvim) - 
 - [neovim/neovim](https://github.com/neovim/neovim) - Vim-fork focused on extensibility and usability
 - [nanotee/nvim-lua-guide](https://github.com/nanotee/nvim-lua-guide) - A guide to using Lua in Neovim
 - [Hammerspoon/hammerspoon](https://github.com/Hammerspoon/hammerspoon) - Staggeringly powerful macOS desktop automation with Lua
@@ -1837,7 +1837,7 @@
 
 ## macos 
 
-- [vicrodh/chilpa](https://github.com/vicrodh/chilpa) - Crossplatform Music Player HiFi, BitPerfect, Multi Source
+- [vicrodh/chilpa](https://github.com/vicrodh/chilpa) - Chilpa is a native Hi-Fi music player unifying local libraries and self-hosted services through a dedicated bit-perfect audio engine. Its open plugin architecture keeps sources independent—one cohesiv
 - [fujiapple852/trippy](https://github.com/fujiapple852/trippy) - A network diagnostic tool
 - [pranshuparmar/witr](https://github.com/pranshuparmar/witr) - Why is this running? Trace any process, port, container, or file back to what started it - CLI + TUI.
 - [rvaiya/warpd](https://github.com/rvaiya/warpd) - A modal keyboard-driven virtual pointer
@@ -3051,7 +3051,7 @@
 ## rust 
 
 - [haroldadmin/attrails](https://github.com/haroldadmin/attrails) - Discover running, hiking, cycling routes on the open social web
-- [vicrodh/chilpa](https://github.com/vicrodh/chilpa) - Crossplatform Music Player HiFi, BitPerfect, Multi Source
+- [vicrodh/chilpa](https://github.com/vicrodh/chilpa) - Chilpa is a native Hi-Fi music player unifying local libraries and self-hosted services through a dedicated bit-perfect audio engine. Its open plugin architecture keeps sources independent—one cohesiv
 - [moiCR/Capsule](https://github.com/moiCR/Capsule) - A Wayland desktop shell built with GPUI
 - [thornbux/glimt](https://github.com/thornbux/glimt) - Quick image viewer in Rust inspired by Geeqie
 - [tsirysndr/rockboxd](https://github.com/tsirysndr/rockboxd) - A modern, network-enabled music player platform built on Rockbox technology https://www.rockbox.org
