@@ -989,6 +989,7 @@
 
 ## docker 
 
+- [ahnafnafee/songmirror](https://github.com/ahnafnafee/songmirror) - SongMirror: self-hosted playlist sync for Spotify, Apple Music, YouTube Music, Amazon Music, Deezer, TIDAL, Qobuz & Jellyfin. Free, open-source Soundiiz / TuneMyMusic alternative with N-way sync, tran
 - [FoxxMD/multi-scrobbler](https://github.com/FoxxMD/multi-scrobbler) - Scrobble plays from multiple sources to multiple clients
 - [Bitpainter75/FerrumPix](https://github.com/Bitpainter75/FerrumPix) - FerrumPix is a desktop photo management and editing application for Linux, Windows and macOS.
 - [stasfilin/nvim-sandbox](https://github.com/stasfilin/nvim-sandbox) - Run Neovim in persistent, project-scoped development containers.
@@ -1963,6 +1964,7 @@
 
 ## music 
 
+- [ahnafnafee/songmirror](https://github.com/ahnafnafee/songmirror) - SongMirror: self-hosted playlist sync for Spotify, Apple Music, YouTube Music, Amazon Music, Deezer, TIDAL, Qobuz & Jellyfin. Free, open-source Soundiiz / TuneMyMusic alternative with N-way sync, tran
 - [vicrodh/chilpa](https://github.com/vicrodh/chilpa) - Chilpa is a native Hi-Fi music player unifying local libraries and self-hosted services through a dedicated bit-perfect audio engine. Its open plugin architecture keeps sources independent—one cohesiv
 - [kawaiiDango/pano-scrobbler](https://github.com/kawaiiDango/pano-scrobbler) - Feature rich scrobbler for Windows, Linux & Android. Supports Last.fm, ListenBrainz, Libre.fm, Teal.fm & Pleroma. With regex edits, charts & Discord Rich Presence.
 - [aome510/spotify-player](https://github.com/aome510/spotify-player) - A Spotify player in the terminal with full feature parity
@@ -2818,6 +2820,7 @@
 
 ## python 
 
+- [ahnafnafee/songmirror](https://github.com/ahnafnafee/songmirror) - SongMirror: self-hosted playlist sync for Spotify, Apple Music, YouTube Music, Amazon Music, Deezer, TIDAL, Qobuz & Jellyfin. Free, open-source Soundiiz / TuneMyMusic alternative with N-way sync, tran
 - [SamR1/FitTrackee](https://github.com/SamR1/FitTrackee) - Self-hosted outdoor activity tracker :bicyclist: [mirror of codeberg repository: https://codeberg.org/FitTrackee/FitTrackee]
 - [Yubico/yubikey-manager](https://github.com/Yubico/yubikey-manager) - Python library and command line tool for configuring any YubiKey over all USB interfaces.
 - [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) - A feature-rich command-line audio/video downloader
@@ -3218,6 +3221,7 @@
 
 ## self-hosted 
 
+- [ahnafnafee/songmirror](https://github.com/ahnafnafee/songmirror) - SongMirror: self-hosted playlist sync for Spotify, Apple Music, YouTube Music, Amazon Music, Deezer, TIDAL, Qobuz & Jellyfin. Free, open-source Soundiiz / TuneMyMusic alternative with N-way sync, tran
 - [FoxxMD/multi-scrobbler](https://github.com/FoxxMD/multi-scrobbler) - Scrobble plays from multiple sources to multiple clients
 - [tsirysndr/rockboxd](https://github.com/tsirysndr/rockboxd) - A modern, network-enabled music player platform built on Rockbox technology https://www.rockbox.org
 - [HemmeligOrg/Hemmelig.app](https://github.com/HemmeligOrg/Hemmelig.app) - Keep your sensitive information out of chat logs, emails, and more with encrypted secrets.
