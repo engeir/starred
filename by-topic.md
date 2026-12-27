@@ -852,6 +852,7 @@
 
 ## cryptography 
 
+- [freenet/freenet-core](https://github.com/freenet/freenet-core) - Declare your digital independence
 - [monero-project/monero](https://github.com/monero-project/monero) - Monero: the secure, private, untraceable cryptocurrency
 
 ## css 
@@ -2673,6 +2674,7 @@
 
 ## p2p 
 
+- [freenet/freenet-core](https://github.com/freenet/freenet-core) - Declare your digital independence
 - [fatedier/frp](https://github.com/fatedier/frp) - A fast reverse proxy to help you expose a local server behind a NAT or firewall to the internet.
 - [Chocobozzz/PeerTube](https://github.com/Chocobozzz/PeerTube) - ActivityPub-federated video streaming platform using P2P directly in your web browser
 - [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) - An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.
@@ -2747,6 +2749,7 @@
 
 ## privacy 
 
+- [freenet/freenet-core](https://github.com/freenet/freenet-core) - Declare your digital independence
 - [HemmeligOrg/Hemmelig.app](https://github.com/HemmeligOrg/Hemmelig.app) - Keep your sensitive information out of chat logs, emails, and more with encrypted secrets.
 - [yjeanrenaud/yj_nearbyglasses](https://github.com/yjeanrenaud/yj_nearbyglasses) - attempting to detect smart glasses nearby and warn you
 - [tutao/tutanota](https://github.com/tutao/tutanota) - Tuta is an email service with a strong focus on security and privacy that lets you encrypt emails, contacts and calendar entries on all your devices.
@@ -3067,6 +3070,7 @@
 
 ## rust 
 
+- [freenet/freenet-core](https://github.com/freenet/freenet-core) - Declare your digital independence
 - [haroldadmin/attrails](https://github.com/haroldadmin/attrails) - Discover running, hiking, cycling routes on the open social web
 - [vicrodh/chilpa](https://github.com/vicrodh/chilpa) - Chilpa is a native Hi-Fi music player unifying local libraries and self-hosted services through a dedicated bit-perfect audio engine. Its open plugin architecture keeps sources independent—one cohesiv
 - [moiCR/Capsule](https://github.com/moiCR/Capsule) - A Wayland desktop shell built with GPUI
