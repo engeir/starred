@@ -1040,6 +1040,7 @@
 
 ## Rust 
 
+- [freenet/freenet-core](https://github.com/freenet/freenet-core) - Declare your digital independence
 - [haroldadmin/attrails](https://github.com/haroldadmin/attrails) - Discover running, hiking, cycling routes on the open social web
 - [vicrodh/chilpa](https://github.com/vicrodh/chilpa) - Chilpa is a native Hi-Fi music player unifying local libraries and self-hosted services through a dedicated bit-perfect audio engine. Its open plugin architecture keeps sources independent—one cohesiv
 - [navikt/cplt](https://github.com/navikt/cplt) - Sandbox for AI coding agents. Runs Copilot CLI, Claude Code, OpenCode, Gemini CLI, Antigravity, Pi, goose or a plain shell inside a kernel-level sandbox, with git and gh guards and sandbox policy comm
