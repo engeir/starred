@@ -1369,7 +1369,7 @@
 
 - [jvierine/signal_processing_course](https://github.com/jvierine/signal_processing_course) - Lecture notes for FYS-2006 Signal Processing
 - [jwcarr/bibfish](https://github.com/jwcarr/bibfish) - Extract entries from a .bib file that are cited in a .tex file
-- [lervag/vimtex](https://github.com/lervag/vimtex) - VimTeX: A modern Vim and neovim filetype plugin for LaTeX files.
+- [NvimTeX/vimtex](https://github.com/NvimTeX/vimtex) - VimTeX: A modern Vim and neovim filetype plugin for LaTeX files.
 - [mszep/pandoc_resume](https://github.com/mszep/pandoc_resume) - The Markdown Resume
 - [brenhinkeller/preprint-template.tex](https://github.com/brenhinkeller/preprint-template.tex) - A template for two-column scientific preprints
 
